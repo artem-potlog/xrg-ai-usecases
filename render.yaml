@@ -1,8 +1,8 @@
-# Render Blueprint — XRG AI Workflow Simulations (static, Vite, hash-routed)
-# Deploy: push the XRG/app folder as a GitHub repo, then in Render: New + > Blueprint.
+# Render Blueprint — AI Workflow Simulations (static, Vite, hash-routed)
+# Deploy: push this folder as a GitHub repo, then in Render: New + > Blueprint.
 services:
   - type: web
-    name: xrg-ai-usecases
+    name: abc-ai-usecases
     runtime: static
     buildCommand: npm ci && npm run build
     staticPublishPath: ./dist
