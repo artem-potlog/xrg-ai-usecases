@@ -39,14 +39,6 @@ export default function App() {
             >
               Tools
             </NavLink>
-            <a
-              href="https://zbcwwz7vf9nnj2dxzi90p-preview-4200.runable.site/"
-              target="_blank"
-              rel="noreferrer"
-              className="text-muted hover:text-white transition"
-            >
-              Original ↗
-            </a>
           </nav>
         </div>
       </header>
